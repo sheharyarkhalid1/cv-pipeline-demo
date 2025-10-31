@@ -1,0 +1,16 @@
+# Default config
+model:
+  weights: "yolov8n.pt"
+  img_size: 640
+  conf: 0.25
+  iou: 0.45
+  device: "auto"  # "cpu" or "0" etc.
+
+tracking:
+  tracker: "bytetrack"  # or "deepsort"
+  max_age: 30
+  iou_threshold: 0.3
+
+paths:
+  source: "samples/images"
+  output_dir: "runs"

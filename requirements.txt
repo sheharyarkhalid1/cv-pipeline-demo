@@ -1,0 +1,13 @@
+ultralytics>=8.3.0
+numpy>=1.23
+opencv-python>=4.8
+pyyaml>=6.0
+tqdm>=4.66
+matplotlib>=3.7
+# Evaluation
+pycocotools>=2.0.7; platform_system != "Windows"
+# Windows users can: pip install git+https://github.com/philferriere/cocoapi.git#subdirectory=PythonAPI
+trackeval>=1.0.5
+# Tracking helpers
+scipy>=1.10
+filterpy>=1.4.5

@@ -1,0 +1,1 @@
+Place sample images in images/ and videos in videos/.
